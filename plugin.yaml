@@ -1,0 +1,12 @@
+name: visualizer
+version: 1.0.0
+description: "Catgirl mood animations for Hermes Agent — displays looping GIFs via chafa in a terminal window, auto-reacting to tool calls"
+author: rwcros11, rwcrosk-arch
+provides_tools:
+  - show_mood
+  - add_animation
+  - list_moods
+provides_hooks:
+  - post_tool_call
+  - on_session_start
+  - on_session_end

@@ -1,0 +1,21 @@
+# Logs
+*.log
+*.log.bak
+*.nohup
+daemon_debug.log
+daemon_stdout.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Dev artifacts
+vid_out/
+*.tmp
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
